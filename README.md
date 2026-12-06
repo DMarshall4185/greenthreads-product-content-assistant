@@ -73,4 +73,10 @@ It serves as an official source of truth for GreenThreads' SKUs, product names, 
 
 ## Testing and Improvements 
 
-I tested three realistic tasks: drafting copy for a single product, keeping details separate across two products, and correcting inaccurate sample copy. I also tested the assistant's limits by asking about missing product specifications, an out-of-scope advertising budget split, and an unsupported carbon-reduction figure. Testing revealed that user-provided product names could be treated as proof and items might be substituted  without confirmation , so I added rules requiring catalog verification before accepting product names and explicit confirmation before substituting an item.
+I tested three realistic tasks: drafting copy for a single product, keeping details separate across two products, and correcting inaccurate sample copy. I also tested the assistant's limits by asking about missing product specifications, an out-of-scope advertising budget split, and an unsupported carbon-reduction figure. Testing revealed that user-provided product names could be treated as proof and items might be substituted  without confirmation, so I added rules requiring catalog verification before accepting product names and explicit confirmation before substituting an item.
+
+### How to Use
+
+1. Set up the project: Create a new ChatGPT project, then paste the provided assistant instructions into the project instructions field, and upload all six approved GreenThreads knowledge files.                                                                                               2. Submit your request: Prompt the assistant using the exact product name and SKU from GT_SKU_Catalog.csv along with any draft copy you want checked against the catalog.
+   
+3.   Review and approve: Check the four section output, supply or verify any details listed under Missing Information or Review Flags, and obtain human Marketing approval before publishing the copy or SEO tags.
