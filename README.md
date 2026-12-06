@@ -50,7 +50,7 @@ Confirm the exact identity of the requested product before substituting a catalo
 
 Provides background on GreenThreads, including the company’s sustainable apparel mission, core product assortment and Fall 2026 Denver launch context  so the assistant can align product descriptions and SEO tags with the brand’s identity and approved data sources.
 
-### Sources_Marketing (2).pdf:
+### Sources_Marketing (1).pdf:
 
 It outlines the approved marketing communication rules that include the requirement to use the exact sustainability certification wording from the SKU catalog without adding any extra adjectives, so the assistant avoids unverified or exaggerated eco-claims.
 
@@ -74,6 +74,8 @@ It serves as an official source of truth for GreenThreads' SKUs, product names, 
 ## Testing and Improvements 
 
 I tested three realistic tasks: drafting copy for a single product, keeping details separate across two products, and correcting inaccurate sample copy. I also tested the assistant's limits by asking about missing product specifications, an out-of-scope advertising budget split, and an unsupported carbon-reduction figure. Testing revealed that user-provided product names could be treated as proof and items might be substituted  without confirmation, so I added rules requiring catalog verification before accepting product names and explicit confirmation before substituting an item.
+
+[Full testing log and reflection](AI-INT.IN%20BUSINESS-HW%234-Dreahma%20Marshall%20%281%29.pdf)
 
 ### How to Use
 
