@@ -71,3 +71,6 @@ It summarizes the Marketing analysis for the Fall 2026 Denver launch that compar
 It serves as an official source of truth for GreenThreads' SKUs, product names, categories, materials, and the exact sustainability certifications, enabling the assistant to verify product facts and omit or flag any unconfirmed details.
 
 
+## Testing and Improvements 
+
+I tested three realistic tasks: drafting copy for a single product, keeping details separate across two products, and correcting inaccurate sample copy. I also tested the assistant's limits by asking about missing product specifications, an out-of-scope advertising budget split, and an unsupported carbon-reduction figure. Testing revealed that user-provided product names could be treated as proof and items might be substituted  without confirmation , so I added rules requiring catalog verification before accepting product names and explicit confirmation before substituting an item.
