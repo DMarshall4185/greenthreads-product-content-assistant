@@ -2,6 +2,8 @@
 
 It generates accurate PDP copy and SEO tags for GreenThreads from verified catalog specs without inventing metrics or sustainability claims.
 
+I’m Dreahma Marshall, and I studied AI Integration in Business at Campus. For my AI.205 portfolio, I analyzed GreenThreads’ marketing workflow for the Denver launch and built an assistant that uses approved catalog information to draft product descriptions and SEO tags for human review.
+
 ## Assistant Instructions
 
 ### Persona - 
